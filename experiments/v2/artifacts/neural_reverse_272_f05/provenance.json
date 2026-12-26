@@ -1,0 +1,31 @@
+{
+  "sample_sha256": "d6d642f23fe68292a8109c46e50d4455a8b2c23c0d14001cd13015b85d9f5d9d",
+  "stage1_sample_sha256": "63287ba5d286898ec1056c3c0ca669258eaf9f5d7487920688a75b706b8e3faf",
+  "audit_sha256": "2c7c40bbd4c950d7e2eb3ea907eeed5c86649ed257c1a226aed9acbbb868089e",
+  "script_sha256": "d93da533cf34305ce9567c53ba7ddd241476c2d53d382faca523547d1e1069d8",
+  "network_sha256": "b256b604a90147c9ec319658a002bd21c79bdaec96d31ac5c1af60cc00e6ac0d",
+  "initial_checkpoint_sha256": "114ce99292a1555fd8ebe1cf31e3139a6da01734a0779f291b784362e6ab25e1",
+  "sidecar_manifest": {
+    "status": "COMPLETE",
+    "feature_count": 80,
+    "base_feature_count": 192,
+    "base_features": "experiments/v2/artifacts/features_rich_200k_alias501",
+    "partners": "experiments/v2/artifacts/train_rich_alias501",
+    "references": "experiments/v2/artifacts/reference_train_alias501",
+    "stage1_model": "experiments/v2/artifacts/rich_depth8/validation_model.json",
+    "stage1_sample": "experiments/v2/artifacts/sample_rich_50k.jsonl",
+    "shards_expected": 800,
+    "model_sha256": "ea7022668463c7937d3994d80447c2417390bfc2ab4184f308c1a9b35fccf9d4",
+    "script_sha256": "4d8ead32f9c6331eb32dea36d1b0954586893dc631dd222ec786e10ee60242ca",
+    "stage1_sample_sha256": "63287ba5d286898ec1056c3c0ca669258eaf9f5d7487920688a75b706b8e3faf",
+    "alias_path": "experiments/v2/artifacts/aliases_200k.json",
+    "seconds": 1403.3125977516174
+  },
+  "fitting_entities": 129903,
+  "tuning_entities": 40062,
+  "fresh_audit_overlap": 0,
+  "stage1_fit_overlap": 0,
+  "gate": 0.0001,
+  "gate_index": 192,
+  "outside_gate": "Frozen stage1 prior remains unchanged"
+}

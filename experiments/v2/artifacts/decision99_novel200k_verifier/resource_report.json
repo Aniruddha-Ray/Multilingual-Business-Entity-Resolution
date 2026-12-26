@@ -1,0 +1,8 @@
+{
+  "global_gpu_peak_observed_mib": 1981,
+  "sampling_seconds": 0.5,
+  "samples": 549,
+  "aggregate_cap_mib": 7168,
+  "extraction_seconds": 846.4866468906403,
+  "launch_verified_allowance_remaining_percent": 28
+}

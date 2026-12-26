@@ -1,0 +1,39 @@
+{
+  "status": "PREPARED",
+  "paired_control": "Existing nested416 checkpoint; identical global70 recomputed BIT_EXACT on all162298 rows",
+  "global_feature_parity": "BIT_EXACT",
+  "references": 300000,
+  "external_references": 60000,
+  "fit_uncertain_pairs": 116101,
+  "stop_uncertain_pairs": 13129,
+  "external_uncertain_pairs": 33068,
+  "map_event_counts": {
+    "global": 6789,
+    "india": 2491,
+    "us": 4011,
+    "S2": 3221,
+    "S3": 3568,
+    "india:S2": 1306,
+    "india:S3": 1546,
+    "us:S2": 2030,
+    "us:S3": 2114
+  },
+  "map_fit_scope": "Only215923 meta-fit reference split,81,588 refs contribute uncertainty pairs; fivefold exclusion for fitting features; stopping/held use fit-only final maps",
+  "fallback": "Use supported country\u00d7source likelihood; event-wise fallback source pooled over countries, country pooled over sources, global. Unknown country uses source/global; unknown source uses country/global; both unknown global.",
+  "numeric_ids_used_as_features": false,
+  "source_values": [
+    "S2",
+    "S3"
+  ],
+  "external_labels_masked": true,
+  "reused_external_cohort": true,
+  "fresh_audit_evaluated": false,
+  "fixed40062_evaluated": false,
+  "source_sha256": {
+    "nested_split": "fab5792eaba053b2dacda43a5a53d8e937045aa46f64eecaa9db370d32496ddc",
+    "nested_global_features": "585a4d633b13217639a84fe21a3985799ebf19ce512f5160139beecca8d53670",
+    "control_model": "caf63fc06dab02834a9165f4ee0602e03afdeeb97e1a2bb142688b9742b5464d",
+    "nested_provenance": "e5a3e20955854dd10226d36d7a932e874322e22d3f87400aa0daa9ae646c243f"
+  },
+  "seconds": 92.66886806488037
+}

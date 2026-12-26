@@ -1,0 +1,256 @@
+{
+  "status": "fit_only_country_association_diagnostic",
+  "events_global": 4929,
+  "country_supported_events": {
+    "india": 2176,
+    "us": 2734
+  },
+  "shared_supported20_events": 249,
+  "shared_absdifference_overhalf": 56,
+  "predeclared_evidence_gate_passed": true,
+  "top_differing_events": [
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "to:ltd"
+      ],
+      "india_support": 2047,
+      "us_support": 456,
+      "india_logodds": 0.1720254589100201,
+      "us_logodds": -3.0,
+      "difference": 3.1720254589100203
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "to:co"
+      ],
+      "india_support": 180,
+      "us_support": 875,
+      "india_logodds": -0.6986641823401983,
+      "us_logodds": -2.883213271746642,
+      "difference": 2.1845490894064437
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "to:corp"
+      ],
+      "india_support": 83,
+      "us_support": 447,
+      "india_logodds": -0.5527593457733367,
+      "us_logodds": -2.5028835292895626,
+      "difference": 1.950124183516226
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "word:l"
+      ],
+      "india_support": 76,
+      "us_support": 152,
+      "india_logodds": -2.0835594100093617,
+      "us_logodds": -0.20618333505214495,
+      "difference": -1.8773760749572168
+    },
+    {
+      "event": [
+        "normalized",
+        "substitute",
+        "to:and"
+      ],
+      "india_support": 38,
+      "us_support": 34,
+      "india_logodds": -1.9128063867865008,
+      "us_logodds": -0.1732335809418549,
+      "difference": -1.739572805844646
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "word:p"
+      ],
+      "india_support": 77,
+      "us_support": 59,
+      "india_logodds": -1.9444825567594928,
+      "us_logodds": -0.2162271020884817,
+      "difference": -1.7282554546710112
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "word:co"
+      ],
+      "india_support": 224,
+      "us_support": 1729,
+      "india_logodds": 0.634701541770645,
+      "us_logodds": -1.0099365083931406,
+      "difference": 1.6446380501637856
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "word:corp"
+      ],
+      "india_support": 241,
+      "us_support": 1592,
+      "india_logodds": 1.0069715264647134,
+      "us_logodds": -0.6097691696752091,
+      "difference": 1.6167406961399227
+    },
+    {
+      "event": [
+        "normalized",
+        "add",
+        "word:l"
+      ],
+      "india_support": 203,
+      "us_support": 546,
+      "india_logodds": -1.2315897804787255,
+      "us_logodds": 0.1565885498192987,
+      "difference": -1.3881783302980242
+    },
+    {
+      "event": [
+        "raw",
+        "delete",
+        "word:technologies"
+      ],
+      "india_support": 43,
+      "us_support": 29,
+      "india_logodds": 0.7082010248422493,
+      "us_logodds": -0.6427736980457653,
+      "difference": 1.3509747228880147
+    },
+    {
+      "event": [
+        "raw",
+        "repeat",
+        "more:l"
+      ],
+      "india_support": 215,
+      "us_support": 614,
+      "india_logodds": -1.2196430305192447,
+      "us_logodds": 0.10528224220082923,
+      "difference": -1.324925272720074
+    },
+    {
+      "event": [
+        "normalized",
+        "repeat",
+        "more:l"
+      ],
+      "india_support": 215,
+      "us_support": 614,
+      "india_logodds": -1.2196430305192447,
+      "us_logodds": 0.10528224220082923,
+      "difference": -1.324925272720074
+    },
+    {
+      "event": [
+        "normalized",
+        "add",
+        "word:partners"
+      ],
+      "india_support": 160,
+      "us_support": 560,
+      "india_logodds": 0.6838514344494159,
+      "us_logodds": -0.6406670413414892,
+      "difference": 1.3245184757909052
+    },
+    {
+      "event": [
+        "normalized",
+        "add",
+        "word:enterprises"
+      ],
+      "india_support": 138,
+      "us_support": 56,
+      "india_logodds": -1.527051759633196,
+      "us_logodds": -0.2617103963539408,
+      "difference": -1.2653413632792554
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "to:partners"
+      ],
+      "india_support": 129,
+      "us_support": 401,
+      "india_logodds": 0.3953542556623686,
+      "us_logodds": -0.8235305934057031,
+      "difference": 1.2188848490680717
+    },
+    {
+      "event": [
+        "raw",
+        "delete",
+        "word:ventures"
+      ],
+      "india_support": 25,
+      "us_support": 26,
+      "india_logodds": 0.6785099930548056,
+      "us_logodds": -0.5232348824240027,
+      "difference": 1.2017448754788083
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "word:enterprises"
+      ],
+      "india_support": 87,
+      "us_support": 51,
+      "india_logodds": -1.470345142009846,
+      "us_logodds": -0.32804158325456706,
+      "difference": -1.1423035587552788
+    },
+    {
+      "event": [
+        "normalized",
+        "add",
+        "word:center"
+      ],
+      "india_support": 590,
+      "us_support": 939,
+      "india_logodds": 1.44328143033219,
+      "us_logodds": 0.4327033648129871,
+      "difference": 1.0105780655192027
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "to:l"
+      ],
+      "india_support": 147,
+      "us_support": 519,
+      "india_logodds": -0.6320626903751076,
+      "us_logodds": 0.37527942439211553,
+      "difference": -1.0073421147672232
+    },
+    {
+      "event": [
+        "normalized",
+        "delete",
+        "word:group"
+      ],
+      "india_support": 90,
+      "us_support": 491,
+      "india_logodds": 0.7050323322708609,
+      "us_logodds": -0.29579119270813986,
+      "difference": 1.0008235249790007
+    }
+  ],
+  "no_held_labels_used": true,
+  "fresh_audit_accessed": false,
+  "seconds": 18.034058094024658
+}

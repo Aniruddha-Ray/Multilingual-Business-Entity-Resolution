@@ -1,0 +1,20 @@
+{
+  "metrics": {
+    "base414": {
+      "ownership_macro_f05": 0.9831312521938247,
+      "weighted_logloss_float64": 0.26513461666319527,
+      "true_positive": 198933,
+      "false_positive": 489
+    },
+    "char_edit484": {
+      "ownership_macro_f05": 0.9833856597346616,
+      "weighted_logloss_float64": 0.25832732569072475,
+      "true_positive": 199022,
+      "false_positive": 471
+    }
+  },
+  "macro_delta_with_global_ownership": 0.00025440754083704735,
+  "improved": 213,
+  "worsened": 106,
+  "fresh_audit_accessed": false
+}

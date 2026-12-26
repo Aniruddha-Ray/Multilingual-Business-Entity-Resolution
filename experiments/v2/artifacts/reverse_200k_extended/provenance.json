@@ -1,0 +1,23 @@
+{
+  "sample_sha256": "d6d642f23fe68292a8109c46e50d4455a8b2c23c0d14001cd13015b85d9f5d9d",
+  "stage1_sample_sha256": "63287ba5d286898ec1056c3c0ca669258eaf9f5d7487920688a75b706b8e3faf",
+  "audit_sha256": "2c7c40bbd4c950d7e2eb3ea907eeed5c86649ed257c1a226aed9acbbb868089e",
+  "script_sha256": "becf0e8edae2e1a1d54933dd2a05460c193ff52cd723e52ad5f5c088979d8021",
+  "initial_model_sha256": "d6cbab1f3617be5a95fd7d56c1ca3c3d5e02c352c3552e271c2a6d23a2997280",
+  "sidecar_manifest": {
+    "status": "COMPLETE",
+    "feature_count": 80,
+    "base_feature_count": 192,
+    "base_features": "experiments/v2/artifacts/features_rich_200k_alias501",
+    "partners": "experiments/v2/artifacts/train_rich_alias501",
+    "references": "experiments/v2/artifacts/reference_train_alias501",
+    "stage1_model": "experiments/v2/artifacts/rich_depth8/validation_model.json",
+    "stage1_sample": "experiments/v2/artifacts/sample_rich_50k.jsonl",
+    "shards_expected": 800,
+    "model_sha256": "ea7022668463c7937d3994d80447c2417390bfc2ab4184f308c1a9b35fccf9d4",
+    "script_sha256": "4d8ead32f9c6331eb32dea36d1b0954586893dc631dd222ec786e10ee60242ca",
+    "stage1_sample_sha256": "63287ba5d286898ec1056c3c0ca669258eaf9f5d7487920688a75b706b8e3faf",
+    "alias_path": "experiments/v2/artifacts/aliases_200k.json",
+    "seconds": 1403.3125977516174
+  }
+}

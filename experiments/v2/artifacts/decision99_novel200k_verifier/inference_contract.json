@@ -1,0 +1,34 @@
+{
+  "feature_count": 262,
+  "feature_layout": {
+    "0:229": "Frozen novel graph/cross features. Original anchor columns never consumed.",
+    "229:232": "Old graph probability (0 for cross-only), old cross probability, strong frozen rich200k probability.",
+    "232:235": "S2 prefix, S3 prefix, other source; numeric ID excluded.",
+    "235:238": "Fitting-reference country vocabulary us,india,unknown.",
+    "238:244": "Original gated core candidate count, probability sum, mean, max, count>=.65, full original candidate count. All core probabilities from frozen OOS .25rich+.375reverse+.375attention.",
+    "244:262": "Novel candidate count; old-aligned and rich teacher top,runner,sum,mean; own-top,own-runner; empirical rank percentiles; singleton flag; count>=.65."
+  },
+  "prior": "Old graph probability aligned from.8 to.65 ifgraph; otherwise cross probability aligned from.665 to.65.",
+  "residual_model": "XGBoost depth7,635 stopping-selected trees; max_bin128 QuantileDMatrix; frozen logit prior.",
+  "fitting": "159816 fitting refs,20165 stopping refs,20019 heldout refs; same frozen reference hash.",
+  "threshold": 0.55,
+  "threshold_selection": "Only extra stopping full-reference macroF0.5, preserving core accepted ownership. No40k threshold selection.",
+  "core_protection": "Existing ownership.winners exact-tie rejection; accepted core IDs and owners frozen before novel branch. No relevant training threshold ties were observed.",
+  "evidence_limit": "Expanded heldout improves previous100k macro by.0001280131 and weighted logloss; fixed40062 remains repeatedly used tuning, not private score.",
+  "script_hashes": {
+    "decision99_novel200k_train.py": "d796bd190e7fb971c891a3c4562b861bd138b63df55e73e880be76150a340193",
+    "decision99_novel_predictor.py": "26246c0e3bffdcf4d86f0e5eb87bb5e2d502e6e07d593518cd174e9f651719a1",
+    "decision99_novel_tuning_evaluate.py": "e7e86409426e0206cb001af0684645eea8fb0e973effa218bb119d76b5994a5e"
+  },
+  "model_sha256": "a3a4cc8e6533ba1f9e53d19bd78466d598254b392a6d0c8384b2d35ea506cae1",
+  "extraction_manifest_sha256": "add644dad80f4bfe6744787e68836fd6e216ff1a2ed14ac0d83bdfeca1576284",
+  "cached_context_verification": {
+    "status": "cached_context_verified",
+    "file": "0000000.npz",
+    "novel_pairs": 5096,
+    "max_feature_difference": 9.5367431640625e-07,
+    "max_probability_difference": 7.142134563764557e-07,
+    "seconds": 23.6461763381958
+  },
+  "fresh_audit_evaluated": false
+}

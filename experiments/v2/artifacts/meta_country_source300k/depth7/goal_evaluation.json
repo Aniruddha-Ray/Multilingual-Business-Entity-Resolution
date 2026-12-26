@@ -1,0 +1,47 @@
+{
+  "status": "tuning_only",
+  "references": 40062,
+  "baseline": {
+    "before_ownership": {
+      "macro_f05": 0.9832857916253858,
+      "pair_precision": 0.9961825502954601,
+      "pair_recall": 0.9614755103070856,
+      "selected": 133859
+    },
+    "after_ownership": {
+      "macro_f05": 0.983291046638011,
+      "pair_precision": 0.9961899923799847,
+      "pair_recall": 0.9614755103070856,
+      "selected": 133858
+    },
+    "threshold": 0.615,
+    "unique_partner_ids": true
+  },
+  "candidate": {
+    "before_ownership": {
+      "macro_f05": 0.9843950518437158,
+      "pair_precision": 0.9968604581792149,
+      "pair_recall": 0.9638332696425868,
+      "selected": 134096
+    },
+    "after_ownership": {
+      "macro_f05": 0.9843950518437158,
+      "pair_precision": 0.9968604581792149,
+      "pair_recall": 0.9638332696425868,
+      "selected": 134096
+    },
+    "threshold": 0.6550000000000005,
+    "unique_partner_ids": true
+  },
+  "macro_delta": 0.0011040052057048589,
+  "descriptive_paired_bootstrap_95pct": [
+    0.0007703316112954967,
+    0.0014462034979735834
+  ],
+  "bootstrap_warning": "Descriptive tuning interval; does not account for model selection.",
+  "improved_references": 690,
+  "worsened_references": 294,
+  "frozen_graph_threshold": 0.8,
+  "frozen_cross_threshold": 0.665,
+  "fresh_audit_evaluated": false
+}

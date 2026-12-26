@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "full_gated_context_pairs": 280347,
+  "raw_name_edit_pairs": 17581,
+  "raw_rival_queries": 7438,
+  "all_edit212_features_exact": true,
+  "all_rival67_and_collective32_features_exact": true,
+  "observable_owner_nodes": 1019645,
+  "head_probabilities_exact": true,
+  "full_composition_probabilities_exact": true,
+  "composition_pairs": 2664313,
+  "reload_permutation_exact_pairs": 128,
+  "unknown_country_global414_exact_pairs": 128,
+  "empty_verified": true,
+  "observable_only_input_signature": "(self, features344, reference_records, candidate_records, group, collective_feature_cache=None)",
+  "indexes_explicit": true,
+  "boundary": "Source316/344 context reused verified cache; all name/country/edit/rival/collective features rebuilt from observable records and explicit indexes. Raw272 extractor not rerun.",
+  "fresh_audit_accessed": false,
+  "test_accessed": false,
+  "seconds": 41.07008409500122,
+  "source_sha256": {
+    "experiments/v2/artifacts/joint_collective655/joint655.json": "5effd4bbe97add2ce472470862a5be1089475544d6c575daf34b4a91296202df",
+    "experiments/v2/artifacts/cleaning99_country_char556/country_char556.json": "53aeecc370d2a61bd626ac954b94eb57b0736f94ade4da687b88dfb6a8b8797e",
+    "experiments/v2/artifacts/decision99_char_edit/edit_map.json": "f3cabda16525580bc64a87b7a7b2f5b255999f793dfe26d32049d06a845beaca",
+    "experiments/v2/artifacts/cleaning99_country_edit/india_map.json": "7ec17a81d519d01aeec6fa281619a013042815595e7de81fe16f277fa113d9fe",
+    "experiments/v2/artifacts/cleaning99_country_edit/us_map.json": "dd08d2e438eae4ac2842ac7ca2f24475bf8c037c9d9771c1d6d0771729c9e43a",
+    "experiments/v2/artifacts/name_edit300k/edit_map.json": "0621485651fba0558d8aa27808782f49e82ae442584d83cdfe221ced3ef34674"
+  }
+}

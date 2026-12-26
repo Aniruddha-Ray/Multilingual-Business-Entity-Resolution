@@ -1,0 +1,362 @@
+{
+  "status": "features_ready",
+  "references": 300000,
+  "uncertain_pairs": 132402,
+  "base_features": 344,
+  "appended_features": 70,
+  "learned_events": 4929,
+  "crossfit_events": [
+    3888,
+    3903,
+    3880,
+    3838,
+    3867
+  ],
+  "fit_pairs": 92643,
+  "stopping_pairs": 13215,
+  "heldout_pairs": 26544,
+  "raw_or_normalized_name_only": true,
+  "numeric_and_address_tokens_excluded": true,
+  "minimum_distinct_reference_support": 8,
+  "training_encoding": "Five reference folds; a fitting reference never contributes labels to its own encoding. Stopping/heldout use map fitted to all fitting references only.",
+  "unsupported_edits": "All likelihood/statistic contributions exactly zero.",
+  "positive_associations": [
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:llp → एलएलपी"
+      ],
+      "match_references": 86,
+      "nonmatch_references": 3,
+      "distinct_references": 89,
+      "log_odds": 2.4979249083481254
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:limited → ਲਿਮਟਿਡ"
+      ],
+      "match_references": 77,
+      "nonmatch_references": 3,
+      "distinct_references": 79,
+      "log_odds": 2.355131550775742
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:private → ਪ੍ਰਾਈਵੇਟ"
+      ],
+      "match_references": 68,
+      "nonmatch_references": 3,
+      "distinct_references": 70,
+      "log_odds": 2.201433714664728
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "word:ervices"
+      ],
+      "match_references": 67,
+      "nonmatch_references": 3,
+      "distinct_references": 70,
+      "log_odds": 2.1902424744242066
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "word:ervice"
+      ],
+      "match_references": 38,
+      "nonmatch_references": 0,
+      "distinct_references": 38,
+      "log_odds": 2.088093264785812
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:ltd → ലിമിറ്റഡ്"
+      ],
+      "match_references": 36,
+      "nonmatch_references": 0,
+      "distinct_references": 36,
+      "log_odds": 2.015869130709872
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:pvt → പ്രൈവറ്റ്"
+      ],
+      "match_references": 36,
+      "nonmatch_references": 0,
+      "distinct_references": 36,
+      "log_odds": 2.015869130709872
+    },
+    {
+      "event": [
+        "normalized",
+        "add",
+        "block:praivrr limirrd"
+      ],
+      "match_references": 97,
+      "nonmatch_references": 9,
+      "distinct_references": 106,
+      "log_odds": 2.009442019953632
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "to:lnc"
+      ],
+      "match_references": 82,
+      "nonmatch_references": 7,
+      "distinct_references": 89,
+      "log_odds": 1.9800047746986382
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "to:smt"
+      ],
+      "match_references": 75,
+      "nonmatch_references": 6,
+      "distinct_references": 81,
+      "log_odds": 1.9694398757529097
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:pvt → প্রাইভেট"
+      ],
+      "match_references": 74,
+      "nonmatch_references": 6,
+      "distinct_references": 80,
+      "log_odds": 1.9541193959909953
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:ltd → লিমিটেড"
+      ],
+      "match_references": 74,
+      "nonmatch_references": 6,
+      "distinct_references": 80,
+      "log_odds": 1.9541193959909953
+    },
+    {
+      "event": [
+        "normalized",
+        "substitute",
+        "to:smt"
+      ],
+      "match_references": 74,
+      "nonmatch_references": 6,
+      "distinct_references": 80,
+      "log_odds": 1.9541193959909953
+    },
+    {
+      "event": [
+        "normalized",
+        "substitute",
+        "to:lnc"
+      ],
+      "match_references": 48,
+      "nonmatch_references": 2,
+      "distinct_references": 50,
+      "log_odds": 1.9407757790646465
+    },
+    {
+      "event": [
+        "raw",
+        "repeat",
+        "more:private"
+      ],
+      "match_references": 157,
+      "nonmatch_references": 22,
+      "distinct_references": 178,
+      "log_odds": 1.8718837962086226
+    }
+  ],
+  "negative_associations": [
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:limited → प्राइवेट"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 127,
+      "distinct_references": 127,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "block:private → public"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 142,
+      "distinct_references": 142,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "to:public"
+      ],
+      "match_references": 2,
+      "nonmatch_references": 178,
+      "distinct_references": 180,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:private → public"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 143,
+      "distinct_references": 143,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:private → लिमिटेड"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 106,
+      "distinct_references": 106,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "normalized",
+        "substitute",
+        "to:group"
+      ],
+      "match_references": 2,
+      "nonmatch_references": 218,
+      "distinct_references": 220,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "to:group"
+      ],
+      "match_references": 2,
+      "nonmatch_references": 328,
+      "distinct_references": 330,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "normalized",
+        "add",
+        "word:holdings"
+      ],
+      "match_references": 7,
+      "nonmatch_references": 339,
+      "distinct_references": 345,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:llc → inc"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 140,
+      "distinct_references": 140,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:llc → co"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 149,
+      "distinct_references": 149,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "block:pvt ltd"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 256,
+      "distinct_references": 256,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "to:holdings"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 192,
+      "distinct_references": 192,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "normalized",
+        "substitute",
+        "to:holdings"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 112,
+      "distinct_references": 112,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "block:public limited"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 133,
+      "distinct_references": 133,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "pair:private → llp"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 125,
+      "distinct_references": 125,
+      "log_odds": -3.0
+    }
+  ],
+  "association_warning": "Observational associations in uncertain retrieved training pairs, not universal stopword/removal rules or evidence of causation.",
+  "source_manifest_sha256": "bcfc7daa53e9002ed9a9fdf04d6ee8e3addea83afeb473eac61a1a8e6907f617",
+  "fresh_audit_evaluated": false,
+  "fixed40k_scored": false,
+  "seconds": 34.839630365371704
+}

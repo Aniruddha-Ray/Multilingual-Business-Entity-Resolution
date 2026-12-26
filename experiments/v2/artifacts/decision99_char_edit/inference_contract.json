@@ -1,0 +1,40 @@
+{
+  "feature_count": 484,
+  "layout": [
+    "frozen344 source-context features",
+    "70 global fitting-only word edit likelihoods from name_edit300k",
+    "70 fitting-only character edit likelihood summaries"
+  ],
+  "character_operation_order": [
+    "all",
+    "add",
+    "delete",
+    "substitute",
+    "repeat"
+  ],
+  "character_channel_order": [
+    "raw",
+    "normalized"
+  ],
+  "summary_order": [
+    "sum",
+    "mean",
+    "minimum",
+    "maximum",
+    "positive_sum",
+    "negative_sum",
+    "supported_count"
+  ],
+  "prior": ".25rich+.375reverse+.375attention; residual base_margin logit clamp1e-6",
+  "inference_gate": "inclusive .05..95 frozen prior; preserve all other probabilities",
+  "reference_crossfit": "Fit split>=3; five folds(hash//10)%5; minimum8 distinct supporting fit refs. Stop2,held0/1 use all-fitting map.",
+  "heldout_feature_reconstruction_rows": 531,
+  "heldout_feature_maxdiff": 0.0,
+  "tuning_base414_parity": "exact",
+  "fresh_audit_evaluated": false,
+  "model_sha256": "83f9b098217a0a27186b2251983f0ef71a007ab231deb7201c0a92f394897b5f",
+  "map_sha256": "f3cabda16525580bc64a87b7a7b2f5b255999f793dfe26d32049d06a845beaca",
+  "word_model": "experiments/v2/artifacts/name_edit300k/name_edit414.json",
+  "word_map": "experiments/v2/artifacts/name_edit300k/edit_map.json",
+  "seconds": 7.274007320404053
+}

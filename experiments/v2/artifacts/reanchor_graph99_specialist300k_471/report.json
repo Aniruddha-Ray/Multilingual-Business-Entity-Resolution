@@ -1,0 +1,14 @@
+{
+  "status": "FIXED_PAIRED300K",
+  "features": 471,
+  "references": 300000,
+  "pairs": 221101,
+  "trees": 686,
+  "best": {
+    "threshold": 0.6500000000000005,
+    "specialist_weight": 0.5
+  },
+  "device": "cuda",
+  "fresh_audit_evaluated": false,
+  "seconds": 53.31888294219971
+}

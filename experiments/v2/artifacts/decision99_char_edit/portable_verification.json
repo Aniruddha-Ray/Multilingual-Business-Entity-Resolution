@@ -1,0 +1,12 @@
+{
+  "status": "portable_verified",
+  "rows": 17581,
+  "feature_and_probability_parity": "exact",
+  "permuted_rows_exact": 128,
+  "empty_and_invalid_input_verified": true,
+  "observable_input_only": true,
+  "signature": "(self, features344, reference_names, candidate_names, group)",
+  "fresh_audit_accessed": false,
+  "seconds": 6.749728441238403,
+  "source_sha256": "5ed10fe131b4dc637e981ccb5e91b941b6e669d1b087ae150d928cd148e81346"
+}

@@ -1,0 +1,14 @@
+{
+  "heldout_paired_macro_delta": 0.00025670639141176,
+  "descriptive_paired_bootstrap95": [
+    6.13287997977028e-05,
+    0.00043249712660563527
+  ],
+  "selection_warning": "One predeclared feature channel; extra reference heldout, not private score.",
+  "script_hashes": {
+    "decision99_char_edit.py": "e7999f54315938c236f2630ceba3a048d0b63f9566a8ffd9b3c77a99af6a2582",
+    "decision99_char_edit_train.py": "877c245081ba91a6927c3198f9cbd88161e8396643a07e307f563538fa5d4a69",
+    "decision99_char_edit_infer.py": "0c768b87644c210ee1bd611731a8a62f76bab374517d3faa5d771d32c0457df5",
+    "decision99_char_edit_overlay.py": "90072abe343212b16540b50fa2a731625b15f7b4367067f7a1961910fb4f3729"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "portable_verified",
+  "novel_rows": 808719,
+  "references": 40062,
+  "feature_count": 262,
+  "all_probabilities_and_priors_exact": true,
+  "reference_batch_parity_rows": 2069,
+  "reference_batch_parity_references": 100,
+  "empty_input_verified": true,
+  "label_free_signature": "(self, novel229, teacher3, partner_ids, group, reference_countries, full_candidate_counts, core_group, core_probability)",
+  "boundary": "262 columns reconstructed from frozen229 extraction features, three cached frozen teachers, source/country observables and frozen core teacher context. Original229 extraction already verified candidate IDs and old branch predictions against independent frozen graph/cross caches on all808719 rows. Original text229 extraction not rerun in this check.",
+  "fresh_audit_evaluated": false,
+  "seconds": 14.342095375061035
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "references": 40062,
+  "gated_pairs": 280347,
+  "name_edit_pairs": 17581,
+  "all_raw_name_features_exact": true,
+  "all_head_probabilities_exact": true,
+  "full_composed_pairs": 2664313,
+  "full_composed_probabilities_exact": true,
+  "permutation_and_reload_exact": true,
+  "invalid_group_inputs_rejected": 3,
+  "interface_inputs": "344 observable features, raw/normalized names, candidate/reference group mapping",
+  "truth_or_fold_used_by_predictor": false,
+  "fresh_audit_evaluated": false,
+  "full_test_run": false,
+  "seconds": 7.6027138233184814,
+  "source_sha256": "b579987900888d2ffce36e0b1d4e431ef67c5ec405fa67ebc6f59149897f97b8"
+}

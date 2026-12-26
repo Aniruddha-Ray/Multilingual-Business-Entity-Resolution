@@ -1,0 +1,97 @@
+{
+  "fit_pairs_total": 92643,
+  "sample_pairs": 4000,
+  "sample_elapsed_seconds": 2.046443223953247,
+  "event_type_counts": {
+    "delete": 3456,
+    "replace": 4180,
+    "insert": 3367
+  },
+  "supported_sample_events": 101,
+  "sample_examples": [
+    [
+      [
+        "delete",
+        "long",
+        "long"
+      ],
+      624,
+      828,
+      1448
+    ],
+    [
+      [
+        "insert",
+        "long",
+        "long"
+      ],
+      577,
+      789,
+      1362
+    ],
+    [
+      [
+        "replace",
+        "long",
+        "long"
+      ],
+      496,
+      465,
+      961
+    ],
+    [
+      [
+        "insert",
+        "",
+        " "
+      ],
+      147,
+      186,
+      333
+    ],
+    [
+      [
+        "replace",
+        " ",
+        "-"
+      ],
+      77,
+      89,
+      166
+    ],
+    [
+      [
+        "delete",
+        "e",
+        ""
+      ],
+      66,
+      67,
+      133
+    ],
+    [
+      [
+        "delete",
+        "r",
+        ""
+      ],
+      62,
+      45,
+      107
+    ],
+    [
+      [
+        "insert",
+        "",
+        "("
+      ],
+      40,
+      51,
+      91
+    ]
+  ],
+  "novel30k_compressed_MiB": 169.38684558868408,
+  "projected_additional70k_MiB": 395.2359730402629,
+  "free_disk_GiB": 5.500385284423828,
+  "logical_CPUs": 20
+}

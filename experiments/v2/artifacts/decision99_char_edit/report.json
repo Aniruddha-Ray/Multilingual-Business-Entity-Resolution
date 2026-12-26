@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE",
+  "threshold": 0.65,
+  "models": {
+    "base414": {
+      "weighted_logloss": 0.2651346166631952,
+      "full_reference_macro_f05": 0.9830971293628002,
+      "heldout_references": 60000,
+      "trees": 599
+    },
+    "char_edit484": {
+      "weighted_logloss": 0.2583273256907247,
+      "full_reference_macro_f05": 0.983353835754212,
+      "heldout_references": 60000,
+      "trees": 600
+    }
+  },
+  "heldout_prior": {
+    "weighted_logloss": 0.3687697120145002,
+    "full_reference_macro_f05": 0.9804264849847597,
+    "heldout_references": 60000
+  },
+  "fixed40k_scored": false,
+  "fresh_audit_evaluated": false,
+  "promotion_gate": true,
+  "macro_delta_vs_ablation": 0.00025670639141176,
+  "references_improved": 214,
+  "references_worsened": 106,
+  "seconds": 23.708978176116943,
+  "promotion_rule": "Appended name-edit features must beat both414-only ablation and frozen prior on heldout weighted logloss and full-reference macroF0.5 at frozen.65."
+}

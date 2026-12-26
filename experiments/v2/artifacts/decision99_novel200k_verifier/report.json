@@ -1,0 +1,217 @@
+{
+  "status": "extra_heldout_complete",
+  "references": 200000,
+  "novel_pairs": 4033284,
+  "feature_count": 262,
+  "fit_references": 159816,
+  "stopping_references": 20165,
+  "heldout_references": 20019,
+  "trees": 635,
+  "countries": [
+    "us",
+    "india"
+  ],
+  "stopping_old_policy": {
+    "macro_f05": 0.9826708504782004,
+    "references": 20165,
+    "novel_pairs": 405190,
+    "novel_truth_pairs": 540,
+    "selected_novel_pairs": 454,
+    "correct_novel_pairs": 432,
+    "wrong_novel_pairs": 22
+  },
+  "stopping_choices": [
+    {
+      "threshold": 0.4,
+      "macro_f05": 0.9829746599151886,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 503,
+      "correct_novel_pairs": 478,
+      "wrong_novel_pairs": 25
+    },
+    {
+      "threshold": 0.45,
+      "macro_f05": 0.9830084705119457,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 499,
+      "correct_novel_pairs": 478,
+      "wrong_novel_pairs": 21
+    },
+    {
+      "threshold": 0.5,
+      "macro_f05": 0.9830084797810018,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 495,
+      "correct_novel_pairs": 475,
+      "wrong_novel_pairs": 20
+    },
+    {
+      "threshold": 0.55,
+      "macro_f05": 0.9830264385507712,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 488,
+      "correct_novel_pairs": 470,
+      "wrong_novel_pairs": 18
+    },
+    {
+      "threshold": 0.6,
+      "macro_f05": 0.9829617645468057,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 481,
+      "correct_novel_pairs": 466,
+      "wrong_novel_pairs": 15
+    },
+    {
+      "threshold": 0.65,
+      "macro_f05": 0.9829921186271355,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 472,
+      "correct_novel_pairs": 460,
+      "wrong_novel_pairs": 12
+    },
+    {
+      "threshold": 0.7,
+      "macro_f05": 0.9830122358086127,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 465,
+      "correct_novel_pairs": 456,
+      "wrong_novel_pairs": 9
+    },
+    {
+      "threshold": 0.75,
+      "macro_f05": 0.9829759158181642,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 458,
+      "correct_novel_pairs": 449,
+      "wrong_novel_pairs": 9
+    },
+    {
+      "threshold": 0.8,
+      "macro_f05": 0.9829547337973087,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 447,
+      "correct_novel_pairs": 439,
+      "wrong_novel_pairs": 8
+    },
+    {
+      "threshold": 0.85,
+      "macro_f05": 0.9828825348030913,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 436,
+      "correct_novel_pairs": 429,
+      "wrong_novel_pairs": 7
+    },
+    {
+      "threshold": 0.9,
+      "macro_f05": 0.9828427793053923,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 421,
+      "correct_novel_pairs": 415,
+      "wrong_novel_pairs": 6
+    },
+    {
+      "threshold": 0.925,
+      "macro_f05": 0.982781441407634,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 404,
+      "correct_novel_pairs": 398,
+      "wrong_novel_pairs": 6
+    },
+    {
+      "threshold": 0.95,
+      "macro_f05": 0.9827380720114187,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 390,
+      "correct_novel_pairs": 385,
+      "wrong_novel_pairs": 5
+    },
+    {
+      "threshold": 0.975,
+      "macro_f05": 0.9824726220954021,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 339,
+      "correct_novel_pairs": 336,
+      "wrong_novel_pairs": 3
+    },
+    {
+      "threshold": 0.99,
+      "macro_f05": 0.9821447452227332,
+      "references": 20165,
+      "novel_pairs": 405190,
+      "novel_truth_pairs": 540,
+      "selected_novel_pairs": 292,
+      "correct_novel_pairs": 289,
+      "wrong_novel_pairs": 3
+    }
+  ],
+  "threshold": 0.55,
+  "heldout_old_policy": {
+    "macro_f05": 0.9824303662453295,
+    "references": 20019,
+    "novel_pairs": 405493,
+    "novel_truth_pairs": 552,
+    "selected_novel_pairs": 449,
+    "correct_novel_pairs": 435,
+    "wrong_novel_pairs": 14
+  },
+  "heldout_candidate": {
+    "macro_f05": 0.9827355193981517,
+    "references": 20019,
+    "novel_pairs": 405493,
+    "novel_truth_pairs": 552,
+    "selected_novel_pairs": 491,
+    "correct_novel_pairs": 480,
+    "wrong_novel_pairs": 11
+  },
+  "heldout_macro_delta": 0.0003051531528221802,
+  "heldout_previous100k": {
+    "macro_f05": 0.9826075062793285,
+    "references": 20019,
+    "novel_pairs": 405493,
+    "novel_truth_pairs": 552,
+    "selected_novel_pairs": 454,
+    "correct_novel_pairs": 449,
+    "wrong_novel_pairs": 5
+  },
+  "heldout_delta_vs_previous100k": 0.0001280131188230653,
+  "heldout_previous100k_logloss": 0.0006051220304639166,
+  "beats_previous100k_macro_and_logloss": true,
+  "improved_references": 51,
+  "worsened_references": 6,
+  "heldout_old_logloss": 0.0008441755932937249,
+  "heldout_new_logloss": 0.0005363432161906667,
+  "promotion_gate": true,
+  "core_accepted_ownership_unchanged": true,
+  "fresh_audit_evaluated": false,
+  "fixed40k_scored": false,
+  "memory_contract": "Dense features quantized and predicted one250-reference shard at a time; no full dense feature matrix or full prediction DMatrix; compressed QuantileDMatrix retained for fit/stop.",
+  "seconds": 282.0602493286133
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "references": 40062,
+  "pairs": 2664313,
+  "gated_pairs": 280347,
+  "maximum_cpu_difference": 1.2814998626708984e-06,
+  "threshold_decisions": "EXACT",
+  "outside_gate": "EXACT",
+  "unseen_country_fallback_decisions": "EXACT global baseline on all pairs",
+  "country_inputs": "Observed country field only; no label or numeric ID feature",
+  "fresh_audit_evaluated": false,
+  "model_sha256": "4a6266351afe7e889b2122dee5e3aaddbc4325bd675ae6c846842f314b4f601b",
+  "adapter_sha256": "34c746b471b7a3be4add8fb745ead76584ecdc9fb8e01bc71bc8882ca3ac12a8"
+}

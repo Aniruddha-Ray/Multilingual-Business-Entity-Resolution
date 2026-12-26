@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "date": "2026-09-26",
+  "selected_model": "missing_address_full_head_challenger",
+  "local_tuning_macro_f05": 0.9864703355603405,
+  "tests": {
+    "passed": 17,
+    "command": "python -m pytest -q tests"
+  },
+  "frozen_scoring_source_and_weights": "Byte-for-byte copies of the selected workspace run",
+  "normalization_arrays": "Both arrays verified against their original neural bundle manifests",
+  "cuda_smoke": {
+    "status": "PASS",
+    "entities": 100,
+    "matches": 318,
+    "singletons": 7,
+    "matching_sha256": "df1f535cd25ced8ff67292bbb252bb0311db97ec2ad79e76c520020bee3fb5f0",
+    "global_unique_ownership": true,
+    "candidate_membership": "PASS",
+    "reference_order_and_readback": "PASS",
+    "scope": "SMOKE ONLY",
+    "model": "missing_address_full_head_challenger",
+    "local_tuning_macro_f05": 0.9864703355603405,
+    "test_accuracy": null,
+    "exact_saved_challenger_tsv_parity": true,
+    "workers": 1,
+    "batch_size": 100
+  },
+  "cpu_raw_tsv_integration": {
+    "synthetic_references": 3,
+    "synthetic_partners": 6,
+    "countries": [
+      "US",
+      "India",
+      "France"
+    ],
+    "indexes_built_from_scratch": true,
+    "official_validation": {
+      "status": "PASS",
+      "official_matching_checks": true,
+      "check_ids": true,
+      "candidate_checks": "Every selected ID checked against its retrieved pool during TSV assembly",
+      "errors": [],
+      "warnings": []
+    }
+  },
+  "index_builder_parity": {
+    "original_partner_build_cc": 9,
+    "original_reference_build_cc": 9,
+    "shared_build_index_cc": 2,
+    "max_helper_cc": 5,
+    "schemas_identical": true,
+    "all_fixture_stored_fields_identical": true
+  },
+  "limits": [
+    "No full challenger test-cohort execution or leaderboard evaluation performed.",
+    "GPU parity used the existing full test indexes; new index builders were compared on a synthetic fixture.",
+    "Tests used Python 3.13.9 with system numerical libraries and normally installed anyascii/tantivy, not a fresh installation of every pinned dependency.",
+    "Original frozen transitive modules are preserved, not comprehensively refactored."
+  ]
+}

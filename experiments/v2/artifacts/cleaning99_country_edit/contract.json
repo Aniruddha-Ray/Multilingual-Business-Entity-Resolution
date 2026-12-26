@@ -1,0 +1,14 @@
+{
+  "control": "unchangedglobal414 + India/USflags =416",
+  "treatment": "append70conditionededitfeatures =486",
+  "support": 8,
+  "country_shrink_weight": "n/(n+32); n=distinct fitting reference support; shrink toglobal association",
+  "unsupported_country_events": "global fallback",
+  "unknown_country_inference": "entire pre-existing global414 head, no countryhead overlay",
+  "reference_split": "identical name-edit-noise-v1 hash;0/1held,2stop,3..9fit",
+  "crossfit": "identical fivefold hash quotient; ownfittingreferencefold excluded from BOTH country and global fallbackmaps",
+  "meaningful_evidence_rule": "atleast10events supportedby20refs inEACHcountry withabsolute rawcountrylikelihooddifference>=.5",
+  "no_sweeps": true,
+  "fresh_audit_accessed": false,
+  "tuning40062_accessed": false
+}

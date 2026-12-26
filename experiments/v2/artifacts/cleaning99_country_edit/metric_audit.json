@@ -1,0 +1,66 @@
+{
+  "parity": "all originalglobal fields, raw IDs, group order, prior, gate positions and exactreferencehash split are identical",
+  "metrics": {
+    "frozen_prior": {
+      "raw": {
+        "macro_f05": 0.9804264849847597,
+        "true_positive": 197946,
+        "false_positive": 732
+      },
+      "ownership": {
+        "macro_f05": 0.9804749653145752,
+        "true_positive": 197938,
+        "false_positive": 717
+      },
+      "weighted_logloss_float64": 0.36876971201450015
+    },
+    "global414": {
+      "raw": {
+        "macro_f05": 0.9830971293628002,
+        "true_positive": 198939,
+        "false_positive": 501
+      },
+      "ownership": {
+        "macro_f05": 0.9831312521938247,
+        "true_positive": 198933,
+        "false_positive": 489
+      },
+      "weighted_logloss_float64": 0.26513461666319527
+    },
+    "global416": {
+      "raw": {
+        "macro_f05": 0.9831841795525712,
+        "true_positive": 198948,
+        "false_positive": 501
+      },
+      "ownership": {
+        "macro_f05": 0.9832280086415777,
+        "true_positive": 198942,
+        "false_positive": 487
+      },
+      "weighted_logloss_float64": 0.2646211583822785
+    },
+    "country486": {
+      "raw": {
+        "macro_f05": 0.9832524648328571,
+        "true_positive": 198956,
+        "false_positive": 492
+      },
+      "ownership": {
+        "macro_f05": 0.9832838098861038,
+        "true_positive": 198950,
+        "false_positive": 481
+      },
+      "weighted_logloss_float64": 0.26376672846010984
+    }
+  },
+  "prior_ownership_effect": {
+    "macro_delta": 4.848032981540241e-05,
+    "references_improved": 14,
+    "references_worsened": 8
+  },
+  "passes_against_control_and_global414": true,
+  "explanation": "Previous root report scored raw per-reference threshold assignments; this pilot enforces global partner ownership first. Prior discrepancy is exactly the ownership effect. Split/gate/prior/order are identical.",
+  "fresh_audit_accessed": false,
+  "tuning40062_accessed": false
+}

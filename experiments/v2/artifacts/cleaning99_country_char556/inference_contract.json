@@ -1,0 +1,33 @@
+{
+  "layout": [
+    "344 source context",
+    "70 global word likelihoods",
+    "2 India/US flags",
+    "70 country word likelihoods",
+    "70 global character likelihoods"
+  ],
+  "count": 556,
+  "prior": ".25rich+.375reverse+.375attention; same frozen logit base margin",
+  "gate": "inclusive .05..95",
+  "country_maps": "minimum8 refs, country support/(support+32) blend toglobal, five fitting-reference crossfit",
+  "character_maps": "Fit split>=3; five folds(hash//10)%5; minimum8 distinct supporting fit refs. Stop2,held0/1 use all-fitting map.",
+  "unknown_country_inference": "fall back to original global414 head, as country486 contract",
+  "training_params": {
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "max_depth": 4,
+    "eta": 0.035,
+    "min_child_weight": 10,
+    "lambda": 15,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "max_bin": 128,
+    "tree_method": "hist",
+    "device": "cuda",
+    "nthread": 2,
+    "seed": 989
+  },
+  "max_rounds": 600,
+  "early_stopping_rounds": 50,
+  "model_sha256": "53aeecc370d2a61bd626ac954b94eb57b0736f94ade4da687b88dfb6a8b8797e"
+}

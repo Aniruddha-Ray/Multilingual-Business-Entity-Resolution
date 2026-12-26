@@ -1,0 +1,43 @@
+{
+  "feature_count": 414,
+  "frozen_base_features": 344,
+  "new_features": 70,
+  "channels": [
+    "raw Unicode names NFC/casefold preserving letter and combining-mark categories",
+    "existing frozen normalized names"
+  ],
+  "numeric_or_address_features": false,
+  "operations": [
+    "addition",
+    "deletion",
+    "substitution",
+    "repetition"
+  ],
+  "feature_order": "For each channel raw,normalized: operations all,add,delete,substitute,repeat; each stores sum,mean,min,max,positive_sum,negative_sum,supported_event_count.",
+  "map_statistics": "Distinct references separately with match/nonmatch occurrence; total support is reference union, not row count.",
+  "support_minimum": 8,
+  "smoothing": "clip((log((positive+2)/(negative+2))-log((positive_class_refs+4)/(negative_class_refs+4)))*support/(support+20),-3,3)",
+  "fitting_leakage_control": "five reference-hash folds; fit rows encoded using other four folds only. Stopping and heldout use all fitting-only map.",
+  "unsupported_events": "Absent from feature vectors; all contribution zero.",
+  "residual_prior": ".25*rich+.375*reverse+.375*attention",
+  "gate": "prior in [.05,.95], observable only",
+  "residual_model": "XGBoost binary logistic residual trees; DMatrix base_margin=logit(clamp(prior,1e-6,1-1e-6)). Use sliced saved booster without further tree selection.",
+  "selected_trees": 599,
+  "normalization": "No new scaling for tree model. Existing344 features unchanged.",
+  "parity_checks": {},
+  "model_files_sha256": {
+    "edit_map.json": "0621485651fba0558d8aa27808782f49e82ae442584d83cdfe221ced3ef34674",
+    "base344.json": "e004426ba74b82e43837aa60669b1c80ab4901004e0d0f96aa3a49aa4fcb027d",
+    "name_edit414.json": "169bcf3349c1bb41922adef3c11b7b922f056ecf0371d8feb341623969ace63f"
+  },
+  "source_files_sha256": {
+    "decision99_name_edit.py": "32ba5f67ae98b07d5ec9a1569facc83a92b2951243fc08836a6a59ac7b1b138b",
+    "decision99_name_edit_train.py": "3063758da7438154f23d687ae77bb46e28615c932333950703d4a09fa210ad7c",
+    "decision99_name_edit_infer.py": "5c1b9c075e5c0d1c1066e32ab4a0ae29f41084a80180a97936a2d78984a57f51",
+    "name_edit300k_prepare.py": "7adcf5f581292bf9258a05d161055236b42f66f0f11a9cea9efe73eba3d2e437",
+    "name_edit300k_train.py": "9305ebab1c999f0521fccd6aa297601061dd9c7303a5f791a8b381530d6735c1",
+    "name_edit300k_evaluate.py": "211272a37fd4fda085a07f36e92d4fa6ee2a9a036e303d2108eadf42840fdf79",
+    "name_edit_inference99.py": "b579987900888d2ffce36e0b1d4e431ef67c5ec405fa67ebc6f59149897f97b8"
+  },
+  "training_references": 300000
+}

@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETE",
+  "reused_external_cohort": true,
+  "external_references": 60000,
+  "strong_baseline_macro_f05": 0.9823704247276287,
+  "control416_macro_f05": 0.9830934691240026,
+  "treatment486_macro_f05": 0.9831643908245342,
+  "delta_vs_control": 7.092170053163604e-05,
+  "improved_references": 86,
+  "worsened_references": 74,
+  "trees": 596,
+  "promotion_gate": true,
+  "threshold": 0.6550000000000005,
+  "control_feature_and_prediction_parity": "BIT_EXACT",
+  "recipe": "Unchanged depth4/600cap/early50/minchild10, same nested240k fit-stop split and strict.01-.99 gate",
+  "fresh_audit_evaluated": false,
+  "fixed40062_evaluated": false,
+  "fulltest_evaluated": false,
+  "seconds": 7.595010995864868
+}

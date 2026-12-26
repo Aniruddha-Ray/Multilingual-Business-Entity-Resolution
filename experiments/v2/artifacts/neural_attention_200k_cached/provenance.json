@@ -1,0 +1,33 @@
+{
+  "prior_bundle": "experiments/v2/artifacts/neural_attention_200k",
+  "prior_selected_epoch": 13,
+  "prior_model_sha256": "9a6ccaf8ef2971089cecd5d6bc05931e2dacf44766def0751a07e3453bdcdf50",
+  "optimizer_restarted": true,
+  "learning_rate": 0.0001,
+  "normalization": "copied unchanged from fitting-only200k statistics",
+  "cache_checkpoint_max_abs_difference": 0.0,
+  "fitting_entities": 120274,
+  "tuning_entities": 40062,
+  "fitting_pairs": 8005972,
+  "tuning_pairs": 2664313,
+  "source_sha256": "a458d9979616847170f81de4319363e35187bc28aeed17d1c8079c595f909c32",
+  "fitting_folds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "tuning_folds": [
+    6,
+    7
+  ],
+  "seed": 418,
+  "threads": 4,
+  "batch": 128,
+  "patience": 8,
+  "epochs": 20,
+  "metadata_note": "Resume arguments explicitly recorded; original architecture config inherited from previous run.",
+  "training_source_file": "training_source.py"
+}

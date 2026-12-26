@@ -1,0 +1,15 @@
+{
+  "status": "features_ready",
+  "pairs": 132402,
+  "references": 300000,
+  "global_extra_parity_max_abs_error": 0.0,
+  "control_features": 416,
+  "treatment_features": 486,
+  "events_with_global_fallback": {
+    "india": 4929,
+    "us": 4929
+  },
+  "seconds": 37.86142158508301,
+  "fresh_audit_accessed": false,
+  "tuning40062_accessed": false
+}

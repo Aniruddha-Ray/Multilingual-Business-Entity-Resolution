@@ -1,0 +1,98 @@
+{
+  "status": "tuning_only",
+  "engine": "xgboost",
+  "depth": 7,
+  "trees": 1343,
+  "best": {
+    "meta_weight": 0.75,
+    "threshold": 0.6550000000000005,
+    "tuning": {
+      "macro_f05": 0.9825512281321922,
+      "entities": 40062,
+      "pair_precision": 0.9973047845704547,
+      "pair_recall": 0.9578126915228818,
+      "candidate_recall": 0.97599700052635,
+      "singleton_accuracy": 0.9836788707543008,
+      "matched_entity_macro_f05": 0.982483590459899
+    }
+  },
+  "curve": [
+    {
+      "meta_weight": 0.0,
+      "threshold": 0.6150000000000004,
+      "tuning": {
+        "macro_f05": 0.9814029344819537,
+        "entities": 40062,
+        "pair_precision": 0.9966230953204676,
+        "pair_recall": 0.9554549321873805,
+        "candidate_recall": 0.97599700052635,
+        "singleton_accuracy": 0.9823555359505955,
+        "matched_entity_macro_f05": 0.9813457960369368
+      }
+    },
+    {
+      "meta_weight": 0.25,
+      "threshold": 0.6050000000000004,
+      "tuning": {
+        "macro_f05": 0.9821370762190925,
+        "entities": 40062,
+        "pair_precision": 0.9969068604633703,
+        "pair_recall": 0.9574233367702302,
+        "candidate_recall": 0.97599700052635,
+        "singleton_accuracy": 0.9819144243493604,
+        "matched_entity_macro_f05": 0.9821504312075482
+      }
+    },
+    {
+      "meta_weight": 0.5,
+      "threshold": 0.6500000000000005,
+      "tuning": {
+        "macro_f05": 0.9824360812997929,
+        "entities": 40062,
+        "pair_precision": 0.9974078860371461,
+        "pair_recall": 0.9571709772083264,
+        "candidate_recall": 0.97599700052635,
+        "singleton_accuracy": 0.9832377591530658,
+        "matched_entity_macro_f05": 0.9823879954764466
+      }
+    },
+    {
+      "meta_weight": 0.75,
+      "threshold": 0.6550000000000005,
+      "tuning": {
+        "macro_f05": 0.9825512281321922,
+        "entities": 40062,
+        "pair_precision": 0.9973047845704547,
+        "pair_recall": 0.9578126915228818,
+        "candidate_recall": 0.97599700052635,
+        "singleton_accuracy": 0.9836788707543008,
+        "matched_entity_macro_f05": 0.982483590459899
+      }
+    },
+    {
+      "meta_weight": 1.0,
+      "threshold": 0.6550000000000005,
+      "tuning": {
+        "macro_f05": 0.9823957130543538,
+        "entities": 40062,
+        "pair_precision": 0.9970890976202623,
+        "pair_recall": 0.9582741490075058,
+        "candidate_recall": 0.97599700052635,
+        "singleton_accuracy": 0.9805910895456551,
+        "matched_entity_macro_f05": 0.982503957041501
+      }
+    }
+  ],
+  "fresh_audit_evaluated": false,
+  "seconds": 197.25650095939636,
+  "source_context": true,
+  "feature_count": 346,
+  "residual_teacher_margin": true,
+  "country_context": true,
+  "observed_training_countries": [
+    "india",
+    "us"
+  ],
+  "unseen_country_policy": "Not validated; route unseen countries to frozen country-agnostic model at inference",
+  "margin_recipe": "logit(mean(rich200k, reverse2131, attention272))"
+}

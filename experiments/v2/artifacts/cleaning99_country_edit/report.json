@@ -1,0 +1,57 @@
+{
+  "threshold": 0.65,
+  "no_sweeps": true,
+  "frozen_prior": {
+    "weighted_logloss": 0.3687697121150555,
+    "full_reference_macro_f05": 0.9804749653145752,
+    "held_references": 60000,
+    "empty_truth_references": 3366,
+    "true_positive": 197938,
+    "false_positive": 717,
+    "truth": 207746
+  },
+  "models": {
+    "global416": {
+      "weighted_logloss": 0.26462115855980095,
+      "full_reference_macro_f05": 0.9832280086415777,
+      "held_references": 60000,
+      "empty_truth_references": 3366,
+      "true_positive": 198942,
+      "false_positive": 487,
+      "truth": 207746,
+      "trees": 600,
+      "observed_process_gpu_peak_mib": 254
+    },
+    "country486": {
+      "weighted_logloss": 0.26376672861720823,
+      "full_reference_macro_f05": 0.9832838098861038,
+      "held_references": 60000,
+      "empty_truth_references": 3366,
+      "true_positive": 198950,
+      "false_positive": 481,
+      "truth": 207746,
+      "trees": 600,
+      "observed_process_gpu_peak_mib": 266
+    }
+  },
+  "status": "complete",
+  "macro_delta_vs_control": 5.580124452599962e-05,
+  "references_improved": 99,
+  "references_worsened": 85,
+  "reference_bootstrap95": [
+    -5.7781950709483924e-05,
+    0.000170108198017759
+  ],
+  "promotion_gate": true,
+  "fit_pairs": 92643,
+  "stop_pairs": 13215,
+  "held_pairs": 26544,
+  "full_scope": "Full held-reference truth and emptyrefs; fixedprior outsidegate; globalownership across300kref; other splits retain prior; no graph/cross/rescue",
+  "unknown_country_inference": "unchanged global414 head",
+  "fresh_audit_accessed": false,
+  "tuning40062_accessed": false,
+  "seconds": 13.727244138717651,
+  "data_sha256": "68674bca21e7d3f61a9de78693667cc6ca65bbac8ab020667722a735cbd8a30e",
+  "diagnostic_sha256": "a189870669cbc36687eb9a86fcf4a869fc6b8295e6dbc818946f04faa00deb5e",
+  "note": "Same previously screened name-edit heldsplit; not untouched audit."
+}

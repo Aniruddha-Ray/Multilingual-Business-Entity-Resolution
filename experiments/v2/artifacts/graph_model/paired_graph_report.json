@@ -1,0 +1,46 @@
+{
+  "baseline": {
+    "macro_f05": 0.9684215162811114,
+    "entities": 10177,
+    "pair_precision": 0.9905983683619931,
+    "pair_recall": 0.9279261363636364,
+    "candidate_recall": 0.9790909090909091,
+    "singleton_accuracy": 0.9636048526863085,
+    "matched_entity_macro_f05": 0.9687110178325906
+  },
+  "graph": {
+    "macro_f05": 0.968520879338957,
+    "entities": 10177,
+    "pair_precision": 0.9849695248239541,
+    "pair_recall": 0.9457386363636363,
+    "candidate_recall": 0.9790909090909091,
+    "singleton_accuracy": 0.9480069324090121,
+    "matched_entity_macro_f05": 0.9697538530242256
+  },
+  "macro_lift": 9.936305784563615e-05,
+  "nonpilot_baseline": {
+    "macro_f05": 0.9684134745915178,
+    "entities": 9863,
+    "pair_precision": 0.9905822721441757,
+    "pair_recall": 0.9275481205871151,
+    "candidate_recall": 0.9791404212931767,
+    "singleton_accuracy": 0.9623655913978495,
+    "matched_entity_macro_f05": 0.968776152594964
+  },
+  "nonpilot_graph": {
+    "macro_f05": 0.9685136469541394,
+    "entities": 9863,
+    "pair_precision": 0.985015869140625,
+    "pair_recall": 0.945624468988955,
+    "candidate_recall": 0.9791404212931767,
+    "singleton_accuracy": 0.946236559139785,
+    "matched_entity_macro_f05": 0.9698495539934096
+  },
+  "novel_candidates": 115762,
+  "novel_true_candidates": 142,
+  "novel_selected": 136,
+  "novel_selected_true": 128,
+  "original_candidate_count": 677623,
+  "total_candidate_count": 793385,
+  "threshold": 0.6800000000000005
+}

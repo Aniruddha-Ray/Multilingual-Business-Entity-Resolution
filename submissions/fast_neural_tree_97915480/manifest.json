@@ -1,0 +1,9 @@
+{
+  "tree_model": "models/tree_model.json",
+  "neural_bundle": "models/neural_bundle",
+  "neural_weight": 0.5,
+  "tree_weight": 0.5,
+  "reverse_neural_weight": 0.0,
+  "threshold": 0.6650000000000005,
+  "status": "Frozen 50/50 neural192 and rich200k tree; original candidates; no global ownership; no reverse or graph expansion"
+}

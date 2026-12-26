@@ -1,0 +1,8 @@
+{
+  "model.pt": "ac4d29496bd09df930d829e90073006c530368e9fc0d263e7007c9e847f873aa",
+  "normalization.npz": "fc47a17b9f0289834654dfcebae4f9d013d5719a026c5697eafb1866b46bedb1",
+  "report.json": "7a51a13cd3db22ff35e2236e63a5a0ef8cb7f9cd2ca0babe2ec98e7222f83cfa",
+  "provenance.json": "2d70b3fdc176937a85f0bdfe0d2c114ca98e03b4805c12ca17e1edb19d49fbcd",
+  "training_source.py": "d93da533cf34305ce9567c53ba7ddd241476c2d53d382faca523547d1e1069d8",
+  "network_source.py": "b256b604a90147c9ec319658a002bd21c79bdaec96d31ac5c1af60cc00e6ac0d"
+}

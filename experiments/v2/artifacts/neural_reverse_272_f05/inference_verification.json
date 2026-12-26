@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "compared_pairs": 11130,
+  "outside_gate_exact_prior_pairs": 9986,
+  "max_absolute_cpu_vs_saved_gpu_difference": 1.7881393432617188e-07
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PREDECLARED_BEFORE_NEW_LABELS",
+  "unix_time": 1790353033.8621073,
+  "primary_manifest_sha256": "cd1c881a75d59c9b9289463d77c2855231bba7f0e06d187545e9b78c0d5944ce",
+  "primary_unchanged": true,
+  "secondary": "Equal-thirds655/583/679 replaces only known-country missing-address originalteacher.05..95 head, same.5 composition; all outside unchanged",
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "thresholds_unchanged": true,
+  "HMM_map": "All-fit index5; rawNFC and existingnormalizednames; 24features",
+  "no_calibration_or_selection_on10k": true,
+  "hashes": {
+    "experiments/v2/artifacts/joint_collective655/joint655.json": "5effd4bbe97add2ce472470862a5be1089475544d6c575daf34b4a91296202df",
+    "experiments/v2/artifacts/global_collective583/global583.json": "d0cf655a5cf591e9b5c596f3c56207de448eb434a46e23f28caae1c10618aa47",
+    "experiments/v2/artifacts/joint_channel679_converged/joint679.json": "d56b9159673a6e31544b921e48ffe6c34026fe16f7abd03f1d23bf5de62c8428",
+    "experiments/v2/artifacts/cleaning99_pairhmm647/channel_models.npz": "83f091eb227ab5b8e91281a673da7838d5880136a93ec734d9611517877e1398",
+    "experiments/v2/artifacts/cleaning99_pairhmm647/vocabulary.json": "ee8cf9dea5e660248854f5f0a7b1ea2f2abae92d76dd4a6a3fe62c1fd3061c9b",
+    "experiments/v2/src/decision99_frozen_validation_raw.py": "c4f204e3b918096499555bda6754d133df812d688cefbc4102a4656ddbd5def1",
+    "experiments/v2/src/decision99_frozen_validation_secondary.py": "a84d72951cf5291de02ce73bd8730bca452ad27f063e3b90e3f1eed9ffaf3311",
+    "experiments/v2/src/reanchor_three_head_inference99.py": "419928671db75718c408490aa186c93c7a8ac7fbd1c9c754ff138c99c5594d44",
+    "experiments/v2/src/cleaning99_pairhmm.py": "4583c1a3495b88d51aa1ea73f9c983c718f0157f9ddeba00ab2d9a449d9ac7eb"
+  },
+  "labels_read": false
+}

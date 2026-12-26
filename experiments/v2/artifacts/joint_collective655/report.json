@@ -1,0 +1,47 @@
+{
+  "status": "COMPLETE",
+  "baseline623": {
+    "macro_f05": 0.984146073195975,
+    "weighted_logloss": 0.24236035075531198,
+    "tp": 199243,
+    "fp": 423
+  },
+  "candidate655": {
+    "macro_f05": 0.9841698096649726,
+    "weighted_logloss": 0.24187203640027932,
+    "tp": 199243,
+    "fp": 423
+  },
+  "promotion_gate": true,
+  "macro_delta": 2.3736468997691904e-05,
+  "improved_refs": 25,
+  "worsened_refs": 24,
+  "trees": 522,
+  "gpu_peak_mib": 278,
+  "aggregate_gpu_before_mib": 61,
+  "references": 60000,
+  "fit_pairs": 38222,
+  "stop_pairs": 5392,
+  "held_pairs": 10934,
+  "control_predictions_and_reference_scores": "EXACT",
+  "params": {
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "max_depth": 4,
+    "eta": 0.035,
+    "min_child_weight": 10,
+    "lambda": 15,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "max_bin": 128,
+    "tree_method": "hist",
+    "device": "cuda",
+    "nthread": 2,
+    "seed": 989
+  },
+  "change": "Append32 already-verified observable sibling features to623; same depth4/600max/early50/seed989,data,weights,uncertainty andmissinggate; frozen.65 threshold; identity joined all group/partner IDs; no new fitted maps or labels in graph features",
+  "fresh_audit_evaluated": false,
+  "fixed40062_evaluated": false,
+  "fulltest_evaluated": false,
+  "seconds": 11.717081308364868
+}

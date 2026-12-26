@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "device": "cpu",
+  "compared_pairs": 55773,
+  "compared_references": 837,
+  "outside_gate_exact_prior_pairs": 49962,
+  "maximum_absolute_difference": 6.258487701416016e-07,
+  "tolerance": 1e-05,
+  "model_sha256": "ac4d29496bd09df930d829e90073006c530368e9fc0d263e7007c9e847f873aa",
+  "normalization_sha256": "fc47a17b9f0289834654dfcebae4f9d013d5719a026c5697eafb1866b46bedb1",
+  "adapter_sha256": "a1b1ef43388a7796fa3d4a809ca4cf49d3d008196f05e5ee5d24994e6a936019"
+}

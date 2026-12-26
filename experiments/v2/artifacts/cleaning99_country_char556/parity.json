@@ -1,0 +1,18 @@
+{
+  "all_pair_rows_and_source_ids_exact": true,
+  "global414_exact": true,
+  "reference_hash_split_exact": true,
+  "fit_crossfold_rule_identical": true,
+  "fit_folds": [
+    41940,
+    42464,
+    41811,
+    41972,
+    41714
+  ],
+  "frozen_country_predictions_exact": true,
+  "frozen_country_per_reference_scores_exact": true,
+  "frozen_country_metrics_exact": true,
+  "no_maps_refitted": true,
+  "fold_provenance": "Both feature generators exclude own fitting reference fold, use only fit>=3 maps for stop/held, and minimum8 distinct references; verified source and saved contracts."
+}

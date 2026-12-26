@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "compared_pairs": 11130,
+  "max_absolute_cpu_vs_saved_gpu_difference": 3.039836883544922e-06,
+  "checks": [
+    "exact candidate ID/order match",
+    "saved best checkpoint reproduced by CPU adapter"
+  ]
+}

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.pytest_cache/
+data/
+indexes/
+runs/
+.deps/
+submissions/run_986470_challenger/full/
+6ab10eb3b23ba_student_resource/student_resource/dataset/
+experiments/v2/artifacts/test_rich_alias501/
+experiments/v2/artifacts/reference_test_alias501/

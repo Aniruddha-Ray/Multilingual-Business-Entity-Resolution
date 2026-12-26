@@ -1,0 +1,63 @@
+{
+  "status": "complete",
+  "frozen_prior": {
+    "weighted_logloss": 0.3687697121150555,
+    "full_reference_macro_f05": 0.9804749653145752,
+    "held_references": 60000,
+    "empty_truth_references": 3366,
+    "true_positive": 197938,
+    "false_positive": 717,
+    "truth": 207746
+  },
+  "frozen_country486": {
+    "weighted_logloss": 0.26376672861720823,
+    "full_reference_macro_f05": 0.9832838098861038,
+    "held_references": 60000,
+    "empty_truth_references": 3366,
+    "true_positive": 198950,
+    "false_positive": 481,
+    "truth": 207746
+  },
+  "country_char556": {
+    "weighted_logloss": 0.256740388404263,
+    "full_reference_macro_f05": 0.9835551599325884,
+    "held_references": 60000,
+    "empty_truth_references": 3366,
+    "true_positive": 199009,
+    "false_positive": 461,
+    "truth": 207746
+  },
+  "promotion_gate": true,
+  "macro_delta_vs_country486": 0.00027135004648474136,
+  "references_improved": 195,
+  "references_worsened": 117,
+  "bootstrap95_descriptive": [
+    0.00010954980651690413,
+    0.0004480791089806031
+  ],
+  "trees": 600,
+  "process_gpu_peak_mib": 282,
+  "fit_pairs": 92643,
+  "stop_pairs": 13215,
+  "held_pairs": 26544,
+  "no_sweeps": true,
+  "threshold": 0.65,
+  "full_scope": "All 60000 held refs, full truth denominators and emptyrefs; outside uncertain gate frozenprior; global unique ownership across300k, other splits remain prior; no graph/cross/rescue",
+  "fresh_audit_accessed": false,
+  "tuning40062_accessed": false,
+  "note": "Previously screened held split; descriptive evidence, not untouched audit.",
+  "seconds": 14.355737209320068,
+  "sources_sha256": {
+    "experiments/v2/artifacts/cleaning99_country_edit/data.npz": "68674bca21e7d3f61a9de78693667cc6ca65bbac8ab020667722a735cbd8a30e",
+    "experiments/v2/artifacts/decision99_char_edit/data.npz": "b34dc83916e61223eea7499f6e1997d1dd464f1c7f203eaba3eafcf80476041c",
+    "experiments/v2/artifacts/cleaning99_country_edit/country486.json": "64cc9dc022e1808343a60ae769e22a1ba9d432904f223da95537a1617cdeb709",
+    "experiments/v2/artifacts/cleaning99_country_edit/india_map.json": "7ec17a81d519d01aeec6fa281619a013042815595e7de81fe16f277fa113d9fe",
+    "experiments/v2/artifacts/cleaning99_country_edit/us_map.json": "dd08d2e438eae4ac2842ac7ca2f24475bf8c037c9d9771c1d6d0771729c9e43a",
+    "experiments/v2/artifacts/decision99_char_edit/edit_map.json": "f3cabda16525580bc64a87b7a7b2f5b255999f793dfe26d32049d06a845beaca",
+    "experiments/v2/artifacts/name_edit300k/edit_map.json": "0621485651fba0558d8aa27808782f49e82ae442584d83cdfe221ced3ef34674",
+    "experiments/v2/artifacts/name_edit300k_data/gated.npz": "295fe8dae7b3c06e367e940b2313f09b828c35d538ff1f4926cd4756d0a70cdf",
+    "experiments/v2/artifacts/name_edit300k_data/full.npz": "dc9cfc23c04f3da04da7db18262437c488ccdb6eccb478b01cc26dcc2d96774e",
+    "experiments/v2/artifacts/name_edit300k_data/entities.json": "048c34eb531954890f412ea9cd732ccbe754e617e2760f310ad16b014ec772c0",
+    "/home/deeponh/amazon-ml-challenge/experiments/v2/src/cleaning99_country_char_train.py": "16325c91ab0643110a686c5e68b1ff48291073b32294757018829165edaaf052"
+  }
+}

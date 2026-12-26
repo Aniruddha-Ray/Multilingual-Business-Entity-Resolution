@@ -1,0 +1,8 @@
+{
+  "status": "FROZEN_PREDICTIONS_EXTERNAL_LABELS_MASKED",
+  "checkpoint_sha256": "1e1be051b773db2d3cd93675d53960918e92718ccc4ab4b8084bed1224fb133e",
+  "maps_sha256": "ae33fdcaaaa0e0ed1c3ba3a84db9806e9db75a9e213a4d06e106350d147887b5",
+  "control_prediction_parity": "BIT_EXACT",
+  "trees": 596,
+  "cohort": "REUSED60k, not fresh holdout"
+}

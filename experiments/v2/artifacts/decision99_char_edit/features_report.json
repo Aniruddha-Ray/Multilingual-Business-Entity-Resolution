@@ -1,0 +1,365 @@
+{
+  "status": "features_ready",
+  "references": 300000,
+  "uncertain_pairs": 132402,
+  "base_features": 414,
+  "appended_features": 70,
+  "learned_events": 1871,
+  "crossfit_events": [
+    1639,
+    1633,
+    1607,
+    1608,
+    1583
+  ],
+  "fit_pairs": 92643,
+  "stopping_pairs": 13215,
+  "heldout_pairs": 26544,
+  "raw_or_normalized_name_only": true,
+  "numeric_and_address_tokens_excluded": false,
+  "minimum_distinct_reference_support": 8,
+  "training_encoding": "Five reference folds; a fitting reference never contributes labels to its own encoding. Stopping/heldout use map fitted to all fitting references only.",
+  "unsupported_edits": "All likelihood/statistic contributions exactly zero.",
+  "positive_associations": [
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:i → l"
+      ],
+      "match_references": 274,
+      "nonmatch_references": 64,
+      "distinct_references": 337,
+      "log_odds": 1.5312294204890535
+    },
+    {
+      "event": [
+        "normalized",
+        "substitute",
+        "chars:i → l"
+      ],
+      "match_references": 246,
+      "nonmatch_references": 59,
+      "distinct_references": 304,
+      "log_odds": 1.4955226784742954
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:l → 1"
+      ],
+      "match_references": 529,
+      "nonmatch_references": 154,
+      "distinct_references": 682,
+      "log_odds": 1.3759140740391909
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "category:L:N"
+      ],
+      "match_references": 1965,
+      "nonmatch_references": 603,
+      "distinct_references": 2563,
+      "log_odds": 1.3597829371567234
+    },
+    {
+      "event": [
+        "normalized",
+        "substitute",
+        "chars:b → 8"
+      ],
+      "match_references": 159,
+      "nonmatch_references": 42,
+      "distinct_references": 201,
+      "log_odds": 1.3538597631997225
+    },
+    {
+      "event": [
+        "normalized",
+        "substitute",
+        "chars:l → 1"
+      ],
+      "match_references": 525,
+      "nonmatch_references": 157,
+      "distinct_references": 681,
+      "log_odds": 1.3500060382753234
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:o → 0"
+      ],
+      "match_references": 821,
+      "nonmatch_references": 251,
+      "distinct_references": 1072,
+      "log_odds": 1.3458156572634505
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:b → 8"
+      ],
+      "match_references": 148,
+      "nonmatch_references": 39,
+      "distinct_references": 187,
+      "log_odds": 1.344611913023067
+    },
+    {
+      "event": [
+        "normalized",
+        "substitute",
+        "chars:o → 0"
+      ],
+      "match_references": 810,
+      "nonmatch_references": 251,
+      "distinct_references": 1060,
+      "log_odds": 1.332329996004992
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:s → 5"
+      ],
+      "match_references": 297,
+      "nonmatch_references": 88,
+      "distinct_references": 385,
+      "log_odds": 1.323251035889946
+    },
+    {
+      "event": [
+        "normalized",
+        "substitute",
+        "category:L:N"
+      ],
+      "match_references": 2074,
+      "nonmatch_references": 673,
+      "distinct_references": 2738,
+      "log_odds": 1.3053082427266407
+    },
+    {
+      "event": [
+        "normalized",
+        "substitute",
+        "chars:s → 5"
+      ],
+      "match_references": 315,
+      "nonmatch_references": 98,
+      "distinct_references": 413,
+      "log_odds": 1.2829602105175613
+    },
+    {
+      "event": [
+        "normalized",
+        "substitute",
+        "chars:ax → ks"
+      ],
+      "match_references": 45,
+      "nonmatch_references": 8,
+      "distinct_references": 52,
+      "log_odds": 1.2558866342376338
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:va → mi"
+      ],
+      "match_references": 851,
+      "nonmatch_references": 289,
+      "distinct_references": 1133,
+      "log_odds": 1.2448198546000517
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:pr → l"
+      ],
+      "match_references": 844,
+      "nonmatch_references": 288,
+      "distinct_references": 1125,
+      "log_odds": 1.239952286798207
+    }
+  ],
+  "negative_associations": [
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:ll → in"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 126,
+      "distinct_references": 126,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:lc → td"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 112,
+      "distinct_references": 112,
+      "log_odds": -3.0
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:in → ll"
+      ],
+      "match_references": 1,
+      "nonmatch_references": 80,
+      "distinct_references": 81,
+      "log_odds": -2.49957139098342
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:p → g"
+      ],
+      "match_references": 2,
+      "nonmatch_references": 87,
+      "distinct_references": 89,
+      "log_odds": -2.3768589544813765
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:td → lp"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 55,
+      "distinct_references": 55,
+      "log_odds": -2.3162675366543937
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "category:L:LMPS"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 53,
+      "distinct_references": 53,
+      "log_odds": -2.267259090265543
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "chars: → ri"
+      ],
+      "match_references": 3,
+      "nonmatch_references": 81,
+      "distinct_references": 84,
+      "log_odds": -2.114575008791739
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:td → p"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 47,
+      "distinct_references": 47,
+      "log_odds": -2.1096095006703925
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "chars: → !"
+      ],
+      "match_references": 1,
+      "nonmatch_references": 54,
+      "distinct_references": 55,
+      "log_odds": -2.0059467675021794
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "chars: → ho"
+      ],
+      "match_references": 1,
+      "nonmatch_references": 52,
+      "distinct_references": 53,
+      "log_odds": -1.9595583357566786
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:lp → td"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 40,
+      "distinct_references": 40,
+      "log_odds": -1.9021099942274493
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "category:LS:PL"
+      ],
+      "match_references": 15,
+      "nonmatch_references": 156,
+      "distinct_references": 171,
+      "log_odds": -1.8246185627363023
+    },
+    {
+      "event": [
+        "raw",
+        "substitute",
+        "chars:. → o"
+      ],
+      "match_references": 3,
+      "nonmatch_references": 61,
+      "distinct_references": 64,
+      "log_odds": -1.7846395181525208
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "chars: → rp"
+      ],
+      "match_references": 0,
+      "nonmatch_references": 35,
+      "distinct_references": 35,
+      "log_odds": -1.7349902727194737
+    },
+    {
+      "event": [
+        "raw",
+        "add",
+        "chars: →  p"
+      ],
+      "match_references": 3,
+      "nonmatch_references": 54,
+      "distinct_references": 57,
+      "log_odds": -1.6467494924593713
+    }
+  ],
+  "association_warning": "Observational associations in uncertain retrieved training pairs, not universal stopword/removal rules or evidence of causation.",
+  "source_manifest_sha256": "bcfc7daa53e9002ed9a9fdf04d6ee8e3addea83afeb473eac61a1a8e6907f617",
+  "fresh_audit_evaluated": false,
+  "fixed40k_scored": false,
+  "seconds": 13.794215679168701,
+  "name_digits_allowed": true,
+  "address_features_excluded": true,
+  "channel": "Generalized character edits, short character identities, position and category context; five fitting-reference crossfolds."
+}
