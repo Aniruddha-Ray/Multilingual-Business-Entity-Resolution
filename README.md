@@ -11,9 +11,41 @@ Team project for the Amazon ML Challenge 2026: find the records that refer to th
 
 The `point22` modules and `prototype.ipynb` explore character n-gram TF-IDF + SVD similarity and further evidence features. They are experiments and are not used by the final inference run.
 
+## Data
+
+| Measure | Value |
+| --- | ---: |
+| Total records | 24.2 million |
+| Training / test records | 12.5 million / 11.7 million |
+| Labelled true match links | 7.6 million |
+| Training businesses with two or more matches | 89.0% |
+| Indian-script names in training sources 2 and 3 | about 753,000 (7.3%) |
+| Countries | US and India in training; France appears only in test |
+
 ## Results
 
-98.6470% macro F0.5 on local tuning data. This is not a leaderboard score.
+**Final pipeline:** 98.65% macro F0.5 on a local tuning set of 40,062 businesses.
+
+**Held-out check:** the closely related ensemble that preceded the final version, on a separate set of 10,000 businesses:
+
+| Measure | Value |
+| --- | ---: |
+| Macro F0.5 | 98.53% |
+| Pair precision | 99.71% |
+| Pair recall | 96.64% |
+| Macro F0.5, India / US | 98.46% / 98.57% |
+
+**Main score models**, each on the 40,062-business tuning set, before the later refinement steps:
+
+| Model | Macro F0.5 |
+| --- | ---: |
+| XGBoost, base features | 97.36% |
+| XGBoost, reverse features | 97.80% |
+| Attention network, base features | 97.78% |
+| Attention network, reverse features | 97.98% |
+| Weighted blend of the four | 98.14% |
+
+These are local validation results, not leaderboard scores. France has no training labels, so its accuracy is not measured.
 
 ## Team
 
